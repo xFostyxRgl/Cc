@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">ChatX</string>
+    <string name="brand_slogan">Connect. Shake. Chat.</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_bump">Bump</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+    <string name="empty_feed_title">Your feed is quiet</string>
+    <string name="empty_feed_subtitle">Share a photo or video, or discover creators in Explore and Bump.</string>
+    <string name="empty_messages_title">No conversations yet</string>
+    <string name="empty_messages_subtitle">Bump with someone nearby or start a private or group chat.</string>
+    <string name="empty_notifications_title">All caught up</string>
+    <string name="empty_notifications_subtitle">Likes, comments, new followers, and Bump requests appear here in real time.</string>
+    <string name="terms_title">ChatX Terms &amp; Privacy</string>
+    <string name="terms_body">ChatX stores only your coarse discovery zone when Nearby Bump is enabled and never exposes your exact GPS coordinates to other users. You control account visibility, blocked users, and account deletion at any time in Settings.</string>
+</resources>

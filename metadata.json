@@ -1,0 +1,6 @@
+{
+  "name": "ChatX",
+  "description": "ChatX – Connect. Shake. Chat. Social media feed, nearby Bump connections, and real-time messaging.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
